@@ -1,0 +1,22 @@
+# Build / IDE
+*.iml
+.gradle
+.kotlin
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+.idea/
+
+# Secrets
+local.properties
+google-services.json
+*.jks
+*.keystore
+
+# Outputs
+*.apk
+*.aab
+/app/release/
