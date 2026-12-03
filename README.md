@@ -2,10 +2,9 @@
 
 카메라 하나로 시작하는 AI 홈트레이닝. 영상 분석으로 운동 자세를 실시간으로 교정하고, 직접 만든 에어마우스로 유산소 게임을 즐기는 안드로이드 앱입니다.
 
-[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/shannti/releases/latest) · Android 8.0 이상 · 가로 화면 전용
+**논문 게재** 「영상 분석 기반 운동 자세 교정 및 유산소 게임 애플리케이션」, 한국정보통신학회논문지 제28권 제11호, 2024.11 · [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11990079) · [DOI](https://doi.org/10.6109/jkiice.2024.28.11.1369)
 
-> **논문 게재** — 「영상 분석 기반 운동 자세 교정 및 유산소 게임 애플리케이션」, 한국정보통신학회논문지 제28권 제11호, pp.1369–1378, 2024.11.<br>
-> [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11990079) · [DOI 10.6109/jkiice.2024.28.11.1369](https://doi.org/10.6109/jkiice.2024.28.11.1369)
+[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/shannti/releases/latest) · Android 8.0 이상 · 가로 화면 전용
 
 <p align="center">
   <img src="screenshots/01.png" width="100%">
