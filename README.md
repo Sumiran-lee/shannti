@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="screenshots/01.png" width="100%">
-  <img src="screenshots/02.png" width="100%">
-  <img src="screenshots/03.png" width="100%">
-  <img src="screenshots/04.png" width="100%">
+  <img src="screenshots/02_v2.png" width="100%">
+  <img src="screenshots/03_v2.png" width="100%">
+  <img src="screenshots/04_v2.png" width="100%">
 </p>
 
 ## 주요 기능
